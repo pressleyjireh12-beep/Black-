@@ -1,73 +1,28 @@
-<!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deep Woods Horror Game</title>
+    <title>Advanced Horror Game</title>
     <style>
-        body { background-color: #000; color: #fff; font-family: Arial, sans-serif; }
-        #gameCanvas { display: block; margin: 0 auto; }
+        body { background: black; color: white; font-family: Arial, sans-serif; }
+        /* Additional styles for gameplay UI */
     </style>
 </head>
 <body>
-    <div id="gameContainer">
-        <canvas id="gameCanvas" width="800" height="600"></canvas>
-    </div>
+    <h1>Welcome to the Advanced Horror Game</h1>
+    <p>Story: You find yourself trapped in an abandoned mansion, where shadows lurk and dark secrets await...</p>
     <script>
-        // Game Variables
-        let canvas = document.getElementById('gameCanvas');
-        let context = canvas.getContext('2d');
-        let gameObjects = [];
-        let player = { x: 100, y: 100, sanity: 100, isAlive: true }; // Player Object
-
-        // Initialize Game
-        function init() {
-            loadTextures();
-            spawnEntities();
-            gameLoop();
+        // JavaScript to manage game physics and gameplay mechanics
+        let player = { x: 0, y: 0, inventory: [] };
+        // Detailed physics interactions (gravity, collision detection)
+        function updatePhysics() {
+            // Physics logic here...
         }
-
-        function loadTextures() {
-            // Load all graphical assets
+        function renderGraphics() {
+            // Graphics rendering logic here...
         }
-
-        function spawnEntities() {
-            // Create enemies, puzzles and game objects
+        function startGame() {
+            // Initialize game settings, load textures...
         }
-
-        function gameLoop() {
-            update();
-            render();
-            requestAnimationFrame(gameLoop);
-        }
-
-        function update() {
-            if (player.isAlive) {
-                handleInput();
-                handleSanityEffects();
-                updateEntities();
-            }
-        }
-
-        function handleInput() {
-            // Handle player input and movement
-        }
-
-        function handleSanityEffects() {
-            // Update sanity mechanics affecting gameplay
-        }
-
-        function updateEntities() {
-            // Update non-player entities and their behaviours
-        }
-
-        function render() {
-            context.clearRect(0, 0, canvas.width, canvas.height);
-            // Render game objects
-        }
-
-        // Start the game
-        init();
+        startGame();
     </script>
 </body>
 </html>

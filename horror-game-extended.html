@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Woods Horror Game</title>
+    <style>
+        body { background-color: #000; color: #fff; font-family: Arial, sans-serif; }
+        #gameCanvas { display: block; margin: 0 auto; }
+    </style>
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    <script>
+        // Game Variables
+        let canvas = document.getElementById('gameCanvas');
+        let context = canvas.getContext('2d');
+        let gameObjects = [];
+        let player = { x: 100, y: 100, sanity: 100, isAlive: true }; // Player Object
+
+        // Initialize Game
+        function init() {
+            loadTextures();
+            spawnEntities();
+            gameLoop();
+        }
+
+        function loadTextures() {
+            // Load all graphical assets
+        }
+
+        function spawnEntities() {
+            // Create enemies, puzzles and game objects
+        }
+
+        function gameLoop() {
+            update();
+            render();
+            requestAnimationFrame(gameLoop);
+        }
+
+        function update() {
+            if (player.isAlive) {
+                handleInput();
+                handleSanityEffects();
+                updateEntities();
+            }
+        }
+
+        function handleInput() {
+            // Handle player input and movement
+        }
+
+        function handleSanityEffects() {
+            // Update sanity mechanics affecting gameplay
+        }
+
+        function updateEntities() {
+            // Update non-player entities and their behaviours
+        }
+
+        function render() {
+            context.clearRect(0, 0, canvas.width, canvas.height);
+            // Render game objects
+        }
+
+        // Start the game
+        init();
+    </script>
+</body>
+</html>
